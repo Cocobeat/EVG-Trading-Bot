@@ -5,10 +5,10 @@
   "trading_paused": true,
   "telegram_update_offset": 64929869,
   "current_regime": "EXTREME_FEAR",
-  "last_fgi": 8,
+  "last_fgi": 10,
   "user_profile": "aggressivo",
   "cooldowns": {},
-  "last_run_time": "2026-12-18T03:43:46.993220+00:00",
+  "last_run_time": "2026-12-18T10:07:10.187867+00:00",
   "trade_stats": {
     "auto_wins": 2,
     "auto_losses": 2,
