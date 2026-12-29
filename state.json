@@ -1,14 +1,14 @@
 {
   "open_positions": {},
-  "last_heartbeat_date": "2026-12-28",
+  "last_heartbeat_date": "2026-12-29",
   "cumulative_pnl_eur": -0.6156596109099951,
   "trading_paused": true,
   "telegram_update_offset": 64929869,
   "current_regime": "EXTREME_FEAR",
-  "last_fgi": 13,
+  "last_fgi": 12,
   "user_profile": "aggressivo",
   "cooldowns": {},
-  "last_run_time": "2026-12-28T20:56:04.766424+00:00",
+  "last_run_time": "2026-12-29T03:18:18.093979+00:00",
   "trade_stats": {
     "auto_wins": 2,
     "auto_losses": 2,
